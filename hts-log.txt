@@ -1,0 +1,46 @@
+HTTrack3.52-0 launched on Fri, 11 Dec 2026 23:48:41 at http://localhost/iatl/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" http://localhost/iatl/ -O1 "C:\My Web Sites\IATL" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:49:13	Warning: 	Moved Permanently for localhost/iatl/?p=83
+23:49:13	Warning: 	File has moved from localhost/iatl/?p=83 to http://localhost/iatl/imtiasmzz/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?p=102
+23:49:17	Warning: 	File has moved from localhost/iatl/?p=102 to http://localhost/iatl/imtiasmzz/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?p=115
+23:49:17	Warning: 	File has moved from localhost/iatl/?p=115 to http://localhost/iatl/imtiasmzz/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?p=123
+23:49:17	Warning: 	File has moved from localhost/iatl/?p=123 to http://localhost/iatl/imtiasmzz/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?p=128
+23:49:17	Warning: 	File has moved from localhost/iatl/?p=128 to http://localhost/iatl/imtiasmzz/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?page_id=38
+23:49:17	Warning: 	File has moved from localhost/iatl/?page_id=38 to http://localhost/iatl/module-2-accessing-text-corpora-and-lexical-resources/
+23:49:17	Warning: 	Moved Permanently for localhost/iatl/?page_id=143
+23:49:17	Warning: 	File has moved from localhost/iatl/?page_id=143 to http://localhost/iatl/our-project/
+23:49:20	Warning: 	Moved Permanently for localhost/iatl/?page_id=145
+23:49:20	Warning: 	File has moved from localhost/iatl/?page_id=145 to http://localhost/iatl/our-purpose/
+23:49:23	Warning: 	Moved Permanently for localhost/iatl/?page_id=147
+23:49:23	Warning: 	File has moved from localhost/iatl/?page_id=147 to http://localhost/iatl/explore-ai-language-technology/
+23:49:23	Warning: 	Moved Permanently for localhost/iatl/?page_id=150
+23:49:23	Warning: 	File has moved from localhost/iatl/?page_id=150 to http://localhost/iatl/contact-us/
+23:49:27	Warning: 	Moved Permanently for localhost/iatl/?p=38
+23:49:27	Warning: 	File has moved from localhost/iatl/?p=38 to http://localhost/iatl/module-2-accessing-text-corpora-and-lexical-resources/
+23:49:27	Warning: 	Moved Permanently for localhost/iatl/?p=71
+23:49:27	Warning: 	File has moved from localhost/iatl/?p=71 to http://localhost/iatl/materials/
+23:50:02	Warning: 	Moved Permanently for localhost/iatl/?p=147
+23:50:02	Warning: 	File has moved from localhost/iatl/?p=147 to http://localhost/iatl/explore-ai-language-technology/
+23:50:02	Warning: 	Moved Permanently for localhost/iatl/?p=132
+23:50:02	Warning: 	File has moved from localhost/iatl/?p=132 to http://localhost/iatl/sentiment-analysis/
+23:50:13	Warning: 	Moved Permanently for localhost/iatl/?p=143
+23:50:13	Warning: 	File has moved from localhost/iatl/?p=143 to http://localhost/iatl/our-project/
+23:50:13	Warning: 	Moved Permanently for localhost/iatl/?p=145
+23:50:13	Warning: 	File has moved from localhost/iatl/?p=145 to http://localhost/iatl/our-purpose/
+23:50:13	Warning: 	Moved Permanently for localhost/iatl/?p=150
+23:50:13	Warning: 	File has moved from localhost/iatl/?p=150 to http://localhost/iatl/contact-us/
+
+HTTrack Website Copier/3.52-0 mirror complete in 1 minutes 33 seconds : 117 links scanned, 99 files written (7986273 bytes overall) [8044174 bytes received at 86496 bytes/sec], 11.7 requests per connection
+(No errors, 34 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
